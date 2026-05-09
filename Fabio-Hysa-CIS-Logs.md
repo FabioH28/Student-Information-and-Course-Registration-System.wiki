@@ -6,7 +6,7 @@ Handling: Student Academic Services — student workflows, course registration, 
 
 This week I focused on testing and improving the Student Academic Services module. I reviewed student workflows related to course browsing, registration, timetable generation, grade viewing, and AI chatbot interactions to ensure proper frontend-backend integration. I also fixed smaller UI and validation issues across the student dashboard and improved API response handling for registration and chatbot features. Together with the team, we reviewed system workflows, documentation, and API stability before continuing with the next development stages.
 
-**Tech explored:** Student API testing, AI chatbot workflow validation, frontend form handling, workflow debugging.
+**Tech explored:**  Student API testing, AI chatbot workflow validation, frontend form handling, workflow debugging.
 
 ---
 
