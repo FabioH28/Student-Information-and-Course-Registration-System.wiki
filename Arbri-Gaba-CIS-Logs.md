@@ -1,6 +1,6 @@
 # Personal Log — Arbri Gaba
 
-Handling: Communications, Clubs, and Messaging — news, events, messaging, clubs, and communication workflows
+Handling: Communications, Clubs and Messaging — news, events, messaging, clubs, and communication workflows
 
 ## Week 5 — 2026-05-04
 
