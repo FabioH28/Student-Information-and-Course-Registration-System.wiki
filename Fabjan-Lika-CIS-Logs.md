@@ -1,4 +1,4 @@
-# Fabjan Lika 
+# Personal Log - Fabjan Lika
 
 Handling: System Admin, Integration, and Deployment — administration workflows, system integration, deployment, analytics, and final release preparation
 
