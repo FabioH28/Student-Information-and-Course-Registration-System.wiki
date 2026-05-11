@@ -7,6 +7,7 @@ Handling: Authentication and User Access — login, security, authentication wor
 This week I focused on testing and improving the authentication and user access module. I reviewed login workflows, password reset functionality, token refresh handling, and protected route behavior to ensure proper integration between frontend and backend. I also fixed smaller validation and session-handling issues related to authentication forms and role-based access. Together with the team, we reviewed API security, documentation, and overall system stability before continuing with the remaining project phases.
 
 **Tech explored:** Authentication API testing, RBAC validation, token handling, session workflow debugging.
+
 ---
 
 ## Week 4 — 2026-04-27
@@ -14,6 +15,7 @@ This week I focused on testing and improving the authentication and user access 
 This week was focused more on analysis and system design. I participated in requirements gathering sessions and discussions related to authentication, authorization, and user access workflows. Together with the team, we worked on the ERD, BPMN diagrams, and database structure for users, roles, refresh tokens, and password reset token support. I also contributed to discussions regarding protected routes, role permissions, and secure access workflows across the system.
 
 **Tech explored:** ERD modelling, BPMN workflow design, authentication system analysis, database relationship planning.
+
 ---
 
 ## Week 3 — 2026-04-20
