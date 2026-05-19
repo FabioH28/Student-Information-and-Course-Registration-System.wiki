@@ -70,6 +70,16 @@ This week I focused on improving the Instructor Dashboard and My Courses section
 
 I also improved the My Courses section so teachers could see only their assigned courses, together with academic year, semester, program, study level, student count, materials count, and weekly progress. The course progress logic was planned around completed weeks out of the total semester weeks. This helped make the course overview more useful and realistic for teachers.
 
+## Week 7 — 2026-05-18
+
+This week I focused on the Teacher Course Detail Page and Weekly Materials section. The Teacher Course Detail Page was important because it connects several teacher workflows under one selected course context, including Materials, Assignments, Attendance, and Grades. I improved the page structure, tab navigation, selected course loading, and the way course offering data is passed to the related sections.
+
+I also worked on Weekly Materials, including material types such as file, link, video, and text. I reviewed material statuses such as draft, scheduled, and published, and connected the material workflow with the selected course, week, topic, and teacher-specific access. This made the materials section more connected to the actual teaching process instead of behaving like a separate static page.
+
+**Documentation/Diagrams worked on:** State Diagram — Course Detail Tabs, Activity Diagram — Open Course Detail, Component Diagram — Course Detail with Child Sections, Package Diagram update, Activity Diagram — Upload Weekly Material, Sequence Diagram — Create/Update Material, State Diagram — Material Status, Communication Diagram — Materials API Flow, DFD subsection — Materials Data Flow.
+
+**Tech explored:** React Router, URL search parameters, tab navigation, material API integration, form handling, material status modelling.
+
 **Documentation/Diagrams worked on:** Activity Diagram — Instructor Dashboard Loading, Sequence Diagram — Fetch Dashboard Data, Component Diagram — Dashboard Components, State Diagram — Dashboard UI States, Activity Diagram — View Assigned Courses, Sequence Diagram — Load Teacher Courses, Object Diagram — Teacher with Assigned Course Offerings, DFD subsection — Assigned Courses Data Flow.
 
 **Tech explored:** React Query, dashboard components, notifications API, course offering API, progress bar logic, UI state handling.
