@@ -3,6 +3,17 @@
 **Handling:** Teacher and Academic Staff Services — academic workflows, instructor pages, attendance and grade management
 
 ---
+## Week 8 — 2026-05-25
+
+This week I focused on the Teacher Assignments Page and student submission review. I worked on assignment creation and editing, due date and time handling, week/topic connection, submitted and missing submission tabs, and viewing submitted files or links. I also improved validation and feedback messages for teacher actions.
+
+The assignment section needed to stay connected with the selected course offering and the students enrolled in that course. I reviewed how assignment data should move between the teacher interface, backend API, database, and student submissions. This helped make the assignment workflow clearer and easier to document.
+
+**Documentation/Diagrams worked on:** Activity Diagram — Create Assignment, Activity Diagram — Review Submissions, Sequence Diagram — Assignment Creation, Sequence Diagram — Submission Review, State Diagram — Assignment Status, Object Diagram — Assignment with Submissions, Communication Diagram — Assignment API Flow, DFD subsection — Assignment and Submission Data Flow.
+
+**Tech explored:** Assignment workflow implementation, form validation, submission review logic, protected file/link viewing, React state management.
+
+---
 ## Week 7 — 2026-05-18
 
 This week I focused on the Teacher Course Detail Page and Weekly Materials section. The Teacher Course Detail Page was important because it connects several teacher workflows under one selected course context, including Materials, Assignments, Attendance, and Grades. I improved the page structure, tab navigation, selected course loading, and the way course offering data is passed to the related sections.
