@@ -3,6 +3,18 @@
 **Handling:** Teacher and Academic Staff Services — academic workflows, instructor pages, attendance and grade management
 
 ---
+
+## Week 9 — 2026-06-01
+
+This week I focused on Attendance Management. I worked on attendance sessions, student attendance rows, attendance status actions, and saving or updating attendance records. The attendance page needed to support statuses such as present, absent, late, and excused while keeping the data connected to the selected course and class session.
+
+I also reviewed the behavior for past, current, and future attendance sessions. Past attendance records should be loaded from the database, current sessions should be editable when allowed, and future sessions should not be filled before the class happens. Since attendance has several states and validation rules, I also expanded the documentation for the attendance workflow.
+
+**Documentation/Diagrams worked on:** Activity Diagram — Mark Attendance, Activity Diagram — Update Attendance, State Diagram — Attendance Status, Sequence Diagram — Save Attendance, Communication Diagram — Attendance API Flow, DFD subsection — Attendance Data Flow, Object Diagram — Attendance Session with Student Records, attendance validation rules.
+
+**Tech explored:** Attendance API, React Query mutations, form state handling, attendance validation, state and data flow diagrams.
+
+---
 ## Week 8 — 2026-05-25
 
 This week I focused on the Teacher Assignments Page and student submission review. I worked on assignment creation and editing, due date and time handling, week/topic connection, submitted and missing submission tabs, and viewing submitted files or links. I also improved validation and feedback messages for teacher actions.
