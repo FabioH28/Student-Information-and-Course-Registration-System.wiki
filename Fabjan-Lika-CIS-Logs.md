@@ -151,3 +151,56 @@ A major focus this week was ensuring the pre-push state was clean and that no se
 **Week 9:** Admin account protection guard + Switch toggle + NativeSelect dropdowns  
 **Week 10:** Admin Analytics + full backend test suite (19 tests passing)  
 **Week 11:** full integration testing + RBAC + pre-push audit + regenerated diagrams + final documentation
+
+---
+
+# 5. Design Patterns
+
+## 5.1 Overview of Design Patterns
+
+Throughout the development of the System Administrator Services module, several well-established design patterns were applied consistently across both the frontend and backend layers. These patterns were not chosen arbitrarily — each one addressed a specific architectural challenge that arose during implementation.
+
+**Component-Based Pattern**
+The entire admin UI was built as a composition of small, self-contained React components. Reusable primitives such as `DataPagination`, `Switch`, and `NativeSelect` were extracted into the shared `frontend/src/components/ui/` directory so they could be consumed across all eight admin pages without duplication. Each page composed these primitives rather than re-implementing its own table, toggle, or dropdown logic.
+
+**Service Layer Pattern**
+All communication between the admin frontend and the backend API was routed through a dedicated service layer in `frontend/src/lib/api.ts`. Admin pages never called `fetch` directly — they called typed wrapper functions such as `usersApi.approveUser()`, `usersApi.resetPassword()`, or `semestersApi.update()`. This kept HTTP details isolated and made it straightforward to add the `email_sent` response field without modifying any page-level code.
+
+**Repository Pattern**
+On the backend, database access was encapsulated through SQLAlchemy ORM sessions passed via FastAPI dependency injection. Route handlers in `backend/src/routes/users.py` and `backend/src/routes/semesters.py` received a `db: Session` parameter and queried through the ORM rather than writing raw SQL. This decoupled the route logic from the database engine and made the test suite possible without a live MySQL connection.
+
+**DTO Pattern (Data Transfer Object)**
+Pydantic schemas in `backend/src/schemas/` defined the exact shape of data crossing the API boundary. Input schemas validated incoming request bodies and output schemas controlled what was returned to the frontend. The `UserOut` schema, for example, exposed only the fields the admin UI needed, keeping internal fields such as the password hash off the wire entirely.
+
+**RBAC Pattern (Role-Based Access Control)**
+Every admin endpoint was protected by the `require_roles("system_admin")` dependency. The system also maintained a `canonical_role` helper that treated the legacy `admin` role value as equivalent to `system_admin`, ensuring backwards compatibility with existing database rows without requiring a migration. Frontend routes were additionally protected by a role-checking context that redirected non-admin users before any admin page could render.
+
+**Guard Pattern (Admin Self-Protection)**
+A dedicated guard inside the `update_user` route handler checked whether the target account held an admin or system_admin role before allowing `is_active` to be set to `false`. If the condition was met, the handler raised a 403 immediately without touching the database. This prevented an admin from accidentally or maliciously locking out all administrative access to the platform.
+
+**Best-Effort Side-Effect Pattern**
+Email notifications were implemented as non-fatal side effects. After each admin action — approve, refuse, create user, update role/status, reset password — the route handler called the email utility inside a try/except block and recorded whether the send succeeded in an `email_sent` boolean on the response. A failure to deliver the email never rolled back the primary operation. The frontend surfaced the `email_sent` flag via a toast so the admin was always informed of the email outcome.
+
+**State Management with React Query**
+Server state across all admin list pages was managed with React Query (`useQuery` and `useMutation`). After any mutating action the relevant query cache was invalidated so the page automatically refetched fresh data without requiring a manual reload. This kept the UI consistent with the database state after approvals, refusals, role changes, and semester activations.
+
+---
+
+## 5.2 Architectural Patterns
+
+At a higher level, the System Administrator Services module was built within an overall architecture that combined several recognised structural patterns.
+
+**Layered (N-Tier) Architecture**
+The system followed a strict three-layer separation: Presentation (React frontend), Application Logic (FastAPI route handlers and Pydantic schemas), and Data (SQLAlchemy ORM over MySQL). The admin module never bypassed a layer — the frontend only spoke to the API, and the API only spoke to the database through the ORM session. This made each layer independently testable and replaceable.
+
+**REST Architecture**
+All admin operations were expressed as standard REST resources. User accounts were a resource at `/users/{id}`, with state transitions expressed as sub-resource actions: `POST /users/{id}/approve`, `POST /users/{id}/refuse`, `POST /users/{id}/reset-password`. Semesters were managed at `/semesters/{id}` with `PATCH` for updates including activation. This made the API self-describing and straightforward to test with standard HTTP tooling.
+
+**Client-Side Filtering and Pagination**
+Because admin list endpoints returned full datasets of manageable size (users, students, courses, semesters), filtering and pagination were handled on the frontend rather than through server-side query parameters. The `usePagination` hook sliced the local array into pages of ten and the `DataPagination` component rendered navigation controls. This reduced API complexity while keeping the user experience responsive for the expected dataset sizes.
+
+**Dependency Injection**
+FastAPI's `Depends()` system was used throughout the backend to inject the database session, the current authenticated user, and the role guard into route handlers. This meant that switching from a live MySQL database to an in-memory SQLite database for tests required only overriding the `get_db` dependency in the test fixture — no route handler code needed to change.
+
+**Test Isolation with In-Memory Database**
+The backend test suite used an isolated SQLite in-memory database created fresh for each test. A `get_db` dependency override in the FastAPI `TestClient` ensured that tests never touched the real `CampusIS` MySQL database. This approach allowed the full admin route behaviour — including RBAC, guard rules, and 404 handling — to be validated in a self-contained environment with deterministic seed data.
