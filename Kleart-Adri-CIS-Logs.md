@@ -2,19 +2,40 @@
 
 **Handling:** Teacher and Academic Staff Services — academic workflows, instructor pages, attendance and grade management
 
+>
+
+---
+
+## Week 10 — 2026-06-08
+
+This week was focused on final integration testing, RBAC validation, bug fixing, final documentation review, project finalization, and the final project presentation. I tested the full Teacher and Academic Staff Services module, including Instructor Dashboard, My Courses, Teacher Course Detail Page, Weekly Materials, Teacher Assignments, Attendance, Grades Management, Students Section, and Academic Staff support pages. I checked whether each section was correctly connected with backend APIs and whether the displayed data matched the logged-in user’s role.
+
+A major focus this week was making sure that teachers could access only their assigned courses, students, materials, assignments, attendance sessions, and grades. I also reviewed error handling, API responses, form validation, React Query cache updates, and UI consistency. Final corrections were made to the documentation so that the written report matched the real frontend sections and the final implemented workflows.
+
+During the finalization phase, I also helped prepare the project for presentation. This included reviewing the main teacher workflows, checking the diagrams used in the documentation, preparing the explanation for the Teacher and Academic Staff Services part, and making sure the module could be clearly demonstrated. The project was finalized and presented on 8 June.
+
+**Documentation/Diagrams worked on:** Updated Use Case Diagram with RBAC, Sequence Diagram — Protected API Access, Communication Diagram — Full Teacher Module Request Flow, Component Diagram — Full Teacher Module, Package Diagram — Final Teacher Module Structure, updated Class Diagram, updated Object Diagrams, Testing Report, Test Case Table, Bug Fixing Notes, Design Patterns, Implementation Summary, Meeting Reports, Final Personal Log, Presentation Notes.
+
+**Design Patterns included:** Component-Based Pattern, Service Layer Pattern, Repository Pattern, DTO Pattern, Factory Pattern, Builder Pattern, RBAC Pattern, State Management/Observer-like Pattern with React Query.
+
+**Tech explored:** REST API testing, RBAC validation, integration testing, React Query cache invalidation, UI validation, design pattern documentation, final documentation review, final presentation preparation.
+
 ---
 
 ## Week 9 — 2026-06-01
 
-This week I focused on Attendance Management. I worked on attendance sessions, student attendance rows, attendance status actions, and saving or updating attendance records. The attendance page needed to support statuses such as present, absent, late, and excused while keeping the data connected to the selected course and class session.
+This week I focused on Attendance Management, Grades Management, and the Students Section. In Attendance Management, I worked on attendance sessions, student attendance rows, attendance status actions, and saving or updating attendance records. The attendance page needed to support statuses such as present, absent, late, and excused while keeping the data connected to the selected course and class session.
 
-I also reviewed the behavior for past, current, and future attendance sessions. Past attendance records should be loaded from the database, current sessions should be editable when allowed, and future sessions should not be filled before the class happens. Since attendance has several states and validation rules, I also expanded the documentation for the attendance workflow.
+I also reviewed the behavior for past, current, and future attendance sessions. Past attendance records should be loaded from the database, current sessions should be editable when allowed, and future sessions should not be filled before the class happens. Since attendance has several states and validation rules, I expanded the documentation for the attendance workflow.
 
-**Documentation/Diagrams worked on:** Activity Diagram — Mark Attendance, Activity Diagram — Update Attendance, State Diagram — Attendance Status, Sequence Diagram — Save Attendance, Communication Diagram — Attendance API Flow, DFD subsection — Attendance Data Flow, Object Diagram — Attendance Session with Student Records, attendance validation rules.
+In Grades Management, I worked on filters such as faculty, program and study level, academic year and semester, and course. I also reviewed grade components such as midterm, project, quiz, and final exam, together with grade value validation, final grade calculation, and pass/fail status. In the Students Section, I reviewed student search, filtering, enrolled student lists, academic overview, attendance risk indicators, and student course registration data where applicable.
 
-**Tech explored:** Attendance API, React Query mutations, form state handling, attendance validation, state and data flow diagrams.
+**Documentation/Diagrams worked on:** Activity Diagram — Mark Attendance, Activity Diagram — Update Attendance, State Diagram — Attendance Status, Sequence Diagram — Save Attendance, Communication Diagram — Attendance API Flow, DFD subsection — Attendance Data Flow, Object Diagram — Attendance Session with Student Records, Activity Diagram — Grade Entry, Activity Diagram — Student Filtering, Sequence Diagram — Save Grades, Sequence Diagram — Load Students by Course, State Diagram — Grade Status, Object Diagram — Student Grade Record, Component Diagram — Grades Management Components, Component Diagram — Students Section Components.
+
+**Tech explored:** Attendance API, Grades API, registrations API, React Query mutations, form state handling, attendance validation, student filtering, grade validation, final grade calculation, academic records integration.
 
 ---
+
 ## Week 8 — 2026-05-25
 
 This week I focused on the Teacher Assignments Page and student submission review. I worked on assignment creation and editing, due date and time handling, week/topic connection, submitted and missing submission tabs, and viewing submitted files or links. I also improved validation and feedback messages for teacher actions.
@@ -26,6 +47,7 @@ The assignment section needed to stay connected with the selected course offerin
 **Tech explored:** Assignment workflow implementation, form validation, submission review logic, protected file/link viewing, React state management.
 
 ---
+
 ## Week 7 — 2026-05-18
 
 This week I focused on the Teacher Course Detail Page and Weekly Materials section. The Teacher Course Detail Page was important because it connects several teacher workflows under one selected course context, including Materials, Assignments, Attendance, and Grades. I improved the page structure, tab navigation, selected course loading, and the way course offering data is passed to the related sections.
@@ -62,8 +84,6 @@ Together with the team, we reviewed API connections, system workflows, and docum
 
 ---
 
----
-
 ## Week 4 — 2026-04-27
 
 This week was focused more on analysis and system design. I participated in requirements gathering sessions and discussions about the university workflows that the system needed to support. Together with the team, we worked on the ERD, BPMN diagrams, DFD, and database structure for modules such as registrations, attendance, grade management, academic records, course offerings, and user roles.
@@ -73,8 +93,6 @@ My contribution in the ERD and BPMN work was focused on the Teacher and Academic
 **Documentation/Diagrams worked on:** ERD group contribution notes, BPMN group contribution notes, DFD Level 0, DFD Level 1 — Teacher and Academic Staff Services, updated Class Diagram, database relationship notes.
 
 **Tech explored:** ERD modelling, BPMN workflow design, DFD modelling, database relationship planning, academic system analysis.
-
----
 
 ---
 
@@ -90,8 +108,6 @@ I also started organizing the Teacher Course Detail Page, which would later conn
 
 ---
 
----
-
 ## Week 2 — 2026-03-30
 
 This week I focused on organizing the structure of the Teacher and Academic Staff Services module and reviewing how academic workflows would function inside the system. I worked on planning features related to teacher login, assigned courses, attendance management, weekly materials, assignment creation, submission review, grade entry, student filtering, and academic staff workflows. Together with the team, we also discussed frontend-backend communication, role-based access control, and how instructor and academic staff pages should interact with the database and APIs.
@@ -101,8 +117,6 @@ I also worked on teacher-related user scenarios and use cases. These included sc
 **Documentation/Diagrams worked on:** Use Case Diagram for Teacher and Academic Staff Services, Activity Diagram — Login, Activity Diagram — Teacher Access Flow, Activity Diagram — Academic Staff Access Flow, User Scenarios, RBAC notes.
 
 **Tech explored:** Academic workflow planning, RBAC structure, frontend-backend integration planning, module architecture design, use case modelling.
-
----
 
 ---
 
@@ -117,3 +131,16 @@ I also contributed to the early functional requirements discussions and helped d
 **Tech explored:** Requirements analysis, functional requirements gathering, university management workflows, full-stack project planning.
 
 ---
+
+# Final Logical Flow Summary
+
+**Week 10:** Full integration testing, RBAC validation, bug fixing, final documentation, project finalization, and final presentation on 8 June.  
+**Week 9:** Attendance, Grades Management, Students Section, and related workflow/data diagrams.  
+**Week 8:** Assignments, submission review, and assignment/submission diagrams.  
+**Week 7:** Teacher Course Detail, Weekly Materials, and course/material diagrams.  
+**Week 6:** Instructor Dashboard, My Courses, and dashboard/course data flow diagrams.  
+**Week 5:** Initial testing, API/RBAC validation, and login/dashboard diagrams.  
+**Week 4:** ERD, BPMN, DFD group design, and teacher-related database/workflow contribution.  
+**Week 3:** Frontend base pages and early class/object/package/component diagrams.  
+**Week 2:** User scenarios, use cases, login/access flows, and RBAC planning.  
+**Week 1:** Functional requirements, teacher module scope, and identification of all main sections.
