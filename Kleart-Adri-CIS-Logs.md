@@ -5,6 +5,18 @@
 >
 
 ---
+# Final Logical Flow Summary
+
+**Week 10:** Full integration testing, RBAC validation, bug fixing, final documentation, project finalization, and final presentation on 8 June.  
+**Week 9:** Attendance, Grades Management, Students Section, and related workflow/data diagrams.  
+**Week 8:** Assignments, submission review, and assignment/submission diagrams.  
+**Week 7:** Teacher Course Detail, Weekly Materials, and course/material diagrams.  
+**Week 6:** Instructor Dashboard, My Courses, and dashboard/course data flow diagrams.  
+**Week 5:** Initial testing, API/RBAC validation, and login/dashboard diagrams.  
+**Week 4:** ERD, BPMN, DFD group design, and teacher-related database/workflow contribution.  
+**Week 3:** Frontend base pages and early class/object/package/component diagrams.  
+**Week 2:** User scenarios, use cases, login/access flows, and RBAC planning.  
+**Week 1:** Functional requirements, teacher module scope, and identification of all main sections.
 
 ## Week 10 — 2026-06-08
 
@@ -132,15 +144,4 @@ I also contributed to the early functional requirements discussions and helped d
 
 ---
 
-# Final Logical Flow Summary
 
-**Week 10:** Full integration testing, RBAC validation, bug fixing, final documentation, project finalization, and final presentation on 8 June.  
-**Week 9:** Attendance, Grades Management, Students Section, and related workflow/data diagrams.  
-**Week 8:** Assignments, submission review, and assignment/submission diagrams.  
-**Week 7:** Teacher Course Detail, Weekly Materials, and course/material diagrams.  
-**Week 6:** Instructor Dashboard, My Courses, and dashboard/course data flow diagrams.  
-**Week 5:** Initial testing, API/RBAC validation, and login/dashboard diagrams.  
-**Week 4:** ERD, BPMN, DFD group design, and teacher-related database/workflow contribution.  
-**Week 3:** Frontend base pages and early class/object/package/component diagrams.  
-**Week 2:** User scenarios, use cases, login/access flows, and RBAC planning.  
-**Week 1:** Functional requirements, teacher module scope, and identification of all main sections.
