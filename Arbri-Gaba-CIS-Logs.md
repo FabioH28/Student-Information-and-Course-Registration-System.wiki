@@ -23,7 +23,7 @@
 
 This week was focused on final integration testing, bug fixing, documentation review, project finalization, and the final project presentation. I reviewed the complete Communications, Clubs, and Messaging module, including Student News, Clubs, Events, Inbox, Compose Message, Communications Dashboard, Staff Inbox, Announcements, and Club Join Requests.
 
-A major focus this week was making sure the communication workflows worked correctly across the different user roles. I checked that students could view announcements, events, club information, and messages, while staff and authorized users could manage communication-related content based on their access level. I also reviewed that club join requests were submitted, displayed, approved, or rejected correctly.
+A major focus this week was making sure the communication workflows worked correctly across the different user roles. I checked that students could view announcements, events, club information, and messages, while staff and authorized users could manage communication-related content based on their access level. I also reviewed that club join requests  were submitted, displayed, approved, or rejected correctly.
 
 I also tested notification behavior, message validation, empty states, API responses, UI consistency, and frontend-backend communication. Smaller issues related to validation messages, page layout, dialog behavior, and communication data loading were corrected before presentation.
 
