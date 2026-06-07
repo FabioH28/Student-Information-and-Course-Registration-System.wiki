@@ -3,6 +3,7 @@
 **Handling:** System Administrator Services — user account management, semester and catalog administration, registration oversight, role-based access control, admin dashboard and analytics
 
 ---
+
 # Final Logical Flow Summary
 
 **Week 10:** Admin Analytics, full backend test suite, full integration testing, RBAC validation, pre-push audit, regenerated diagrams, final documentation, project finalization, and final presentation on 8 June.  
@@ -15,6 +16,8 @@
 **Week 3:** Frontend base admin pages and class/object/package/component diagrams.  
 **Week 2:** User scenarios, use cases, login/access/RBAC diagrams.  
 **Week 1:** Functional requirements, admin module scope, and identification of all main sections.
+
+---
 
 ## Week 10 — 2026-06-08
 
@@ -141,5 +144,4 @@ I also contributed to the early functional requirements discussions and helped d
 **Tech explored:** Requirements analysis, functional requirements gathering, university management workflows, full-stack project planning.
 
 ---
-
 
