@@ -1,4 +1,4 @@
-# Personal Log — Helio Myrteza
+# Personal Log - Helio Myrteza
 
 **Handling:** Finance Staff Services — invoices, payments, student balances, account holds, dashboard reporting, and faculty-scoped finance access
 
